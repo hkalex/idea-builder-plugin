@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "idea-builder",
+  "version": "1.0.0",
+  "description": "A pipeline of interactive agents that turns a high-level idea into solidified requirements, a solution design, a tested implementation, and an assurance review. Supports multiple ideas per project.",
+  "keywords": [
+    "engineering",
+    "requirements",
+    "architecture",
+    "implementation",
+    "workflow",
+    "pipeline"
+  ],
+  "license": "MIT"
+}

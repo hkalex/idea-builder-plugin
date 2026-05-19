@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "active_idea": null,
+  "next_id": 1,
+  "ideas": [],
+  "_notes": {
+    "active_idea": "The id (e.g. '0001') of the idea that phase commands currently act on. Set by /idea and /idea-switch.",
+    "next_id": "The next numeric id to allocate. /idea uses it, then increments it.",
+    "ideas_entry_shape": {
+      "id": "0001",
+      "slug": "payment-retry",
+      "folder": "ideas/0001-payment-retry",
+      "title": "Human-confirmed short title",
+      "created_at": "ISO-8601",
+      "current_phase": "interview | business | solution | implementation | assurance",
+      "current_status": "pending | in_progress | awaiting_gate | complete"
+    },
+    "sync_rule": "Each idea entry's current_phase/current_status mirror that idea's own run-state.json. The idea's run-state.json is the source of truth; this index is a convenience registry kept in step with it."
+  }
+}

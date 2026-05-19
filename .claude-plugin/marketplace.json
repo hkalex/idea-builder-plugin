@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "idea-builder-marketplace",
+  "owner": {
+    "name": "Idea Builder"
+  },
+  "plugins": [
+    {
+      "name": "idea-builder",
+      "source": "./",
+      "description": "Pipeline of interactive agents: Interview, BA, SA, Implementation Owner, and Assurance. Turns a high-level idea into a tested, reviewed implementation."
+    }
+  ]
+}

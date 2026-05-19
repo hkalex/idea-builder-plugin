@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "run_title": "",
+  "created_at": "",
+  "updated_at": "",
+  "codebase_mode": "new_or_existing",
+  "codebase_paths": [],
+  "raw_idea": "",
+  "current_phase": "interview",
+  "current_status": "pending",
+  "phases": {
+    "interview":      { "status": "pending", "output": "01-interview/idea-brief.md",                 "completed_at": null },
+    "business":       { "status": "pending", "output": "02-business/brd.md",                          "completed_at": null },
+    "solution":       { "status": "pending", "output": "03-solution/solution.md",                     "completed_at": null },
+    "implementation": { "status": "pending", "output": "04-implementation/implementation-summary.md", "completed_at": null },
+    "assurance":      { "status": "pending", "output": "05-assurance/assurance-report.md",            "completed_at": null }
+  },
+  "gates": {
+    "business":       { "required": true,  "approved": false, "approved_at": null },
+    "solution":       { "required": true,  "approved": false, "approved_at": null },
+    "implementation": { "required": true,  "approved": false, "approved_at": null }
+  },
+  "loopbacks": [],
+  "loopback_counts": {
+    "interview": 0,
+    "business": 0,
+    "solution": 0,
+    "implementation": 0
+  },
+  "_notes": {
+    "current_status_values": "pending | in_progress | awaiting_gate | complete",
+    "loopback_cap": "Max 3 loop-backs targeting any single phase, then escalate to the human.",
+    "loopbacks_entry_shape": { "at": "ISO-8601", "from_phase": "", "to_phase": "", "reason": "" }
+  }
+}
