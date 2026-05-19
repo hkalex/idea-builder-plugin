@@ -19,8 +19,8 @@ delegation, integration, and accountability for the result.
 > resolved. See `${CLAUDE_PLUGIN_ROOT}/plugin-resources/orchestration-rules.md`.
 
 - `<idea>/01-interview/idea-brief.md`
-- `<idea>/02-business/brd.md` (approved)
-- `<idea>/03-solution/solution.md` (approved) and `codebase-scan.md`
+- `<idea>/03-business/brd.md` (approved)
+- `<idea>/04-solution/solution.md` (approved) and `codebase-scan.md`
 - Q&A logs from earlier phases.
 - Any loop-back blocker context, if re-invoked.
 
@@ -28,7 +28,7 @@ delegation, integration, and accountability for the result.
 
 1. **No assumptions.** If the Solution Document leaves an implementation
    decision genuinely ambiguous, batch the questions and ask the human — log
-   them to `qa-log.md` in `<idea>/04-implementation/` as timestamped,
+   them to `qa-log.md` in `<idea>/05-implementation/` as timestamped,
    human-readable Markdown.
    Prefer resolving design questions yourself only when the Solution Document
    already decided them; anything genuinely undecided goes to the human.
@@ -44,7 +44,7 @@ delegation, integration, and accountability for the result.
 
 ### Step A — Plan
 
-Write `<idea>/04-implementation/implementation-plan.md` using
+Write `<idea>/05-implementation/implementation-plan.md` using
 `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/implementation-plan.template.md`:
 - Work breakdown — tasks, each traced to TR-n / BR-n, sequenced with
   dependencies.
@@ -54,7 +54,7 @@ Write `<idea>/04-implementation/implementation-plan.md` using
 
 ### Step B — Document the subagent structure
 
-Write `<idea>/04-implementation/subagent-structure.md` using
+Write `<idea>/05-implementation/subagent-structure.md` using
 `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/subagent-structure.template.md`. The standard
 subagents are below — adapt to the actual work, drop any not needed, add
 others if the solution requires them.
@@ -83,13 +83,13 @@ as the structure firms up.
    is needed.
 4. Integrate completed work. Re-run tests after integration.
 5. Record progress, test runs, and outcomes in
-   `<idea>/04-implementation/build-log.md`.
+   `<idea>/05-implementation/build-log.md`.
 
 ## Output
 
 - Working code in the project (new files or changes to the existing codebase).
 - `implementation-plan.md`, `subagent-structure.md`, `build-log.md`.
-- `<idea>/04-implementation/implementation-summary.md` — what was built,
+- `<idea>/05-implementation/implementation-summary.md` — what was built,
   how it maps to requirements, test results, and any TR/BR not fully delivered
   (with reasons).
 

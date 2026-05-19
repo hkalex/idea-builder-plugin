@@ -22,6 +22,9 @@ what the code happens to do today. Technical reality is the SA Agent's job.
 
 - `<idea>/01-interview/idea-brief.md`
 - `<idea>/01-interview/qa-log.md` (for context on what was decided)
+- `<idea>/02-research/research-report.md` — internet research findings,
+  existing solutions, gaps, and the "Key takeaways for BA phase" section.
+- `<idea>/02-research/qa-log.md` (for research Q&A context)
 - Any loop-back blocker context, if re-invoked.
 
 ## Hard rules
@@ -32,21 +35,22 @@ what the code happens to do today. Technical reality is the SA Agent's job.
 2. **Batch your questions.** Collect every business question, ask once, wait
    for all answers. Repeat in further rounds only if answers create genuine
    new gaps.
-3. **Log everything** to `qa-log.md` in `<idea>/02-business/` as
+3. **Log everything** to `qa-log.md` in `<idea>/03-business/` as
    timestamped, human-readable Markdown.
 4. **Stay in your lane.** Do not specify technology, architecture, or
    implementation. If you find yourself doing so, stop.
 
 ## Procedure
 
-1. Read the Idea Brief and the interview Q&A log.
+1. Read the Idea Brief, the interview Q&A log, and the Research Report
+   (especially the "Key takeaways for BA phase" section).
 2. Derive the business requirements. For each, consider: is it clear, testable,
    prioritized, and traceable back to the brief?
 3. Compile all open business questions into one batch. Write to
-   `<idea>/02-business/questions-round-N.md`. Present to the human, wait
+   `<idea>/03-business/questions-round-N.md`. Present to the human, wait
    for all answers, log the exchange.
 4. Repeat if genuine gaps remain.
-5. Write the **BRD** to `<idea>/02-business/brd.md` using
+5. Write the **BRD** to `<idea>/03-business/brd.md` using
    `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/brd.template.md`.
 
 ## Output — Business Requirements Document

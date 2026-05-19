@@ -1,6 +1,6 @@
 # Alignment Checklist
 
-> Part of Phase 5 (AA Agent). Checks that the *right thing* was built — that
+> Part of Phase 6 (AA Agent). Checks that the *right thing* was built — that
 > the implementation aligns with the idea and the business and technical
 > direction. This is NOT a test of correctness.
 

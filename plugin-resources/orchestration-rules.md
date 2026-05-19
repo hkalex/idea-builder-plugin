@@ -20,7 +20,7 @@ its own folder, state, log, and phase artifacts:
     NNNN-slug/                ← one folder per idea (e.g. 0001-payment-retry)
       run-state.json
       master-log.md
-      01-interview/ … 05-assurance/
+      01-interview/ … 06-assurance/
 ```
 
 The `.idea-builder/` folder lives in the **user's project** and holds only
@@ -34,9 +34,10 @@ never write runtime state there, as the plugin directory is replaced on update.
 - `next_id` — the next numeric id to allocate.
 - `ideas` — one entry per idea (id, slug, folder, title, current phase/status).
 
-**The active idea.** Phase commands (`/idea-ba`, `/idea-sa`, `/idea-implement`,
-`/idea-assurance`) act on whichever idea is `active_idea`. `/idea` creates a new
-idea and makes it active. `/idea-switch` changes the active idea.
+**The active idea.** Phase commands (`/idea-research`, `/idea-ba`, `/idea-sa`,
+`/idea-implement`, `/idea-assurance`) act on whichever idea is `active_idea`.
+`/idea` creates a new idea and makes it active. `/idea-switch` changes the
+active idea.
 
 **Every phase command must, before doing anything else:**
 1. Read `ideas-index.json`. If `active_idea` is null or there are no ideas,
@@ -46,7 +47,7 @@ idea and makes it active. `/idea-switch` changes the active idea.
    0002 — admin-dashboard." This makes a wrong active idea obvious immediately,
    before any work happens.
 4. From here on, all paths below (`run-state.json`, `master-log.md`,
-   `01-interview/` … `05-assurance/`) mean the files **inside that idea's
+   `01-interview/` … `06-assurance/`) mean the files **inside that idea's
    folder**.
 
 Ideas are independent. Idea 0001 may be at implementation while 0002 is still
@@ -84,6 +85,7 @@ idea's run must keep both that `run-state.json` **and** the idea's entry in
 | Phase          | Agent file (`.claude/agents/`) | Ends with             |
 |----------------|--------------------------------|-----------------------|
 | interview      | `interview-agent.md`           | handoff (no gate)     |
+| research       | `research-agent.md`            | handoff (no gate)     |
 | business       | `ba-agent.md`                  | **BA approval gate**  |
 | solution       | `sa-agent.md`                  | **SA approval gate**  |
 | implementation | `io-agent.md`                  | **IO approval gate**  |

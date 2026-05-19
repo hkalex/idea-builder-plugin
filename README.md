@@ -25,15 +25,15 @@ Once installed, the commands below are available in any project.
 ## The pipeline
 
 ```
-  /idea ──▶ Interview ──▶ /idea-ba ──▶ BA ──▶ /idea-sa ──▶ SA
-                                                            │
-                              ┌─────────────────────────────┘
-                              ▼
-              /idea-implement ──▶ Implementation Owner ──▶ /idea-assurance ──▶ Assurance
-                                       │
-                       spawns ─────────┤
-                                       ▼
-            Planner · Developer · Tester · Reviewer · Infra Manager
+  /idea ──▶ Interview ──▶ /idea-research ──▶ Research ──▶ /idea-ba ──▶ BA ──▶ /idea-sa ──▶ SA
+                                                                                             │
+                                                         ┌───────────────────────────────────┘
+                                                         ▼
+                                         /idea-implement ──▶ Implementation Owner ──▶ /idea-assurance ──▶ Assurance
+                                                                      │
+                                                      spawns ─────────┤
+                                                                      ▼
+                                        Planner · Developer · Tester · Reviewer · Infra Manager
 ```
 
 ## Commands
@@ -41,6 +41,7 @@ Once installed, the commands below are available in any project.
 | Command | Purpose |
 |---------|---------|
 | `/idea "<description>"` | Registers a new idea, makes it active, runs the Interview phase. |
+| `/idea-research` | Research phase — searches the internet for existing solutions, competitive landscape, and technical approaches; asks research-informed follow-up questions. |
 | `/idea-ba` | Business Analyst phase on the active idea — produces the Business Requirements Document. Ends at the BA approval gate. |
 | `/idea-sa` | Solution Architect phase — scans the codebase (if existing) and produces the Solution Document. Ends at the SA approval gate. |
 | `/idea-implement` | Implementation phase — the IO Agent plans, spawns subagents, writes real code, runs tests. Ends at the IO approval gate. |
@@ -49,8 +50,8 @@ Once installed, the commands below are available in any project.
 
 ## Agents
 
-Five subagents ship with the plugin: Interview, BA, SA, Implementation Owner
-(IO), and Assurance (AA). The IO Agent spawns its own working subagents
+Six agents ship with the plugin: Interview, Research, BA, SA, Implementation
+Owner (IO), and Assurance (AA). The IO Agent spawns its own working subagents
 (Planner, Developer, Tester, Reviewer, Infrastructure Manager) during the
 build.
 
@@ -74,8 +75,8 @@ The plugin ships static content; your project holds the runtime state.
 idea-builder/                       ← the plugin (read-only once installed)
   .claude-plugin/plugin.json          plugin manifest
   .claude-plugin/marketplace.json     marketplace manifest
-  commands/                           the 6 slash commands
-  agents/                             the 5 agents
+  commands/                           the 7 slash commands
+  agents/                             the 6 agents
   plugin-resources/
     orchestration-rules.md            shared pipeline rules
     templates/                        blank document templates
@@ -87,15 +88,15 @@ idea-builder/                       ← the plugin (read-only once installed)
       NNNN-slug/                      one self-contained run per idea
         run-state.json                this idea's state
         master-log.md                 this idea's run log
-        01-interview/ … 05-assurance/ phase artifacts
+        01-interview/ … 06-assurance/ phase artifacts
 ```
 
 ## How to use
 
 1. Install the plugin (see above).
 2. In your project, run `/idea "the idea you want to build"`.
-3. Run, in order, as each phase finishes: `/idea-ba`, `/idea-sa`,
-   `/idea-implement`, `/idea-assurance`.
+3. Run, in order, as each phase finishes: `/idea-research`, `/idea-ba`,
+   `/idea-sa`, `/idea-implement`, `/idea-assurance`.
 4. Answer the questions each agent batches for you.
 5. Approve (or reject with feedback) at the BA, SA, and IO gates.
 6. For another idea, run `/idea` again, or `/idea-switch` to move between

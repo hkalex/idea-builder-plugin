@@ -31,8 +31,10 @@ Read `<idea>/run-state.json`.
 
 - If `phases.interview.status` is not `complete`, the Interview phase is not
   done. Tell the human to run `/idea` first (or finish the interview) and stop.
+- If `phases.research.status` is not `complete`, the Research phase is not
+  done. Tell the human to run `/idea-research` first and stop.
 - If `phases.business.status` is already `complete`, the BRD already exists.
-  Tell the human, point them to `<idea>/02-business/brd.md`, and ask
+  Tell the human, point them to `<idea>/03-business/brd.md`, and ask
   whether they want to re-run the phase (e.g. to revise it) before proceeding.
   Only continue if they confirm.
 
@@ -46,8 +48,9 @@ phase**. If the idea's `run-state.json` shows a pending loop-back targeting
    `current_status: "in_progress"`. Append "PHASE STARTED — business" to
    `<idea>/master-log.md`.
 2. Load `.claude/agents/ba-agent.md` and follow it exactly. The BA Agent reads
-   the Idea Brief, batches its business questions to the human, logs all Q&A to
-   `<idea>/02-business/qa-log.md`, and produces `<idea>/02-business/brd.md`.
+   the Idea Brief and the Research Report, batches its business questions to the
+   human, logs all Q&A to `<idea>/03-business/qa-log.md`, and produces
+   `<idea>/03-business/brd.md`.
 3. If the BA Agent raises a blocker (e.g. the Idea Brief is too thin to
    analyze), follow the loop-back protocol in `orchestration-rules.md` — the
    target would be the interview phase.
@@ -72,7 +75,7 @@ When the business phase is complete and the gate approved:
    `current_phase` / `current_status` into the idea's entry in
    `.idea-builder/ideas-index.json`.
 2. Append "PHASE COMPLETED — business" to `<idea>/master-log.md`.
-3. Tell the human the BRD is approved at `<idea>/02-business/brd.md`, and
+3. Tell the human the BRD is approved at `<idea>/03-business/brd.md`, and
    that the next phase (solution architecture) is run with `/idea-sa`.
 
 Do not start the solution phase. This command ends here.

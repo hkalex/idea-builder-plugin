@@ -1,6 +1,6 @@
 # Assurance Report
 
-> Output of Phase 5 (AA Agent). The closing verdict on whether the
+> Output of Phase 6 (AA Agent). The closing verdict on whether the
 > implementation matches the human's intent and the agreed direction.
 
 - **Run title:** <title>

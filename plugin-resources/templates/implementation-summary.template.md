@@ -1,6 +1,6 @@
 # Implementation Summary
 
-> Output of Phase 4 (IO Agent). What was built, how it maps to requirements,
+> Output of Phase 5 (IO Agent). What was built, how it maps to requirements,
 > and the state of testing.
 
 - **Run title:** <title>

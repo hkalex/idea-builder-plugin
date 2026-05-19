@@ -1,6 +1,6 @@
 # Subagent Structure
 
-> Part of Phase 4 (IO Agent). Documents which subagents the IO Agent uses,
+> Part of Phase 5 (IO Agent). Documents which subagents the IO Agent uses,
 > their roles, and the exact prompt each receives.
 >
 > If the work cannot be fully decomposed up front, fill in the "Possible

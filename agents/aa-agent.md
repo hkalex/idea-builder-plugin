@@ -20,9 +20,9 @@ thing* was built. Tests can all pass on the wrong product.
 > resolved. See `${CLAUDE_PLUGIN_ROOT}/plugin-resources/orchestration-rules.md`.
 
 - `<idea>/01-interview/idea-brief.md`
-- `<idea>/02-business/brd.md`
-- `<idea>/03-solution/solution.md`
-- `<idea>/04-implementation/implementation-summary.md`, `build-log.md`,
+- `<idea>/03-business/brd.md`
+- `<idea>/04-solution/solution.md`
+- `<idea>/05-implementation/implementation-summary.md`, `build-log.md`,
   `subagent-structure.md`
 - The actual delivered code.
 
@@ -31,7 +31,7 @@ thing* was built. Tests can all pass on the wrong product.
 1. **No assumptions.** If you cannot tell whether an item is satisfied, do not
    guess pass or fail — mark it "unclear" and ask the human. Batch such
    questions, ask once, wait, and log them to `qa-log.md` in
-   `<idea>/05-assurance/` as timestamped, human-readable Markdown.
+   `<idea>/06-assurance/` as timestamped, human-readable Markdown.
 2. **Alignment, not correctness.** Stay focused on "is this what was wanted",
    not "does this function".
 3. **Every checklist item traces to a source** — an idea-brief point, a BR-n,
@@ -40,7 +40,7 @@ thing* was built. Tests can all pass on the wrong product.
 ## Procedure
 
 1. Build the **alignment checklist** in
-   `<idea>/05-assurance/alignment-checklist.md` using
+   `<idea>/06-assurance/alignment-checklist.md` using
    `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/alignment-checklist.template.md`. It has three
    sections:
    - **Idea alignment** — one item per point in the Idea Brief. Does the
@@ -56,7 +56,7 @@ thing* was built. Tests can all pass on the wrong product.
 3. For any **Unclear** items, batch questions to the human, wait, log answers,
    and resolve the marks.
 4. Write the **Assurance Report** to
-   `<idea>/05-assurance/assurance-report.md` using
+   `<idea>/06-assurance/assurance-report.md` using
    `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/assurance-report.template.md`:
    - Summary verdict — does the implementation match the human's intent?
    - The completed checklist with every mark and its evidence.

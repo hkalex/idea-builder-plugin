@@ -21,6 +21,15 @@ Event types: `RUN STARTED`, `RUN RESUMED`, `PHASE STARTED`, `PHASE COMPLETED`,
 - **<YYYY-MM-DD HH:MM> — PHASE COMPLETED** — interview. Output:
   `01-interview/idea-brief.md`.
 
+- **<YYYY-MM-DD HH:MM> — PHASE STARTED** — research.
+
+- **<YYYY-MM-DD HH:MM> — QUESTIONS ASKED** — research, round 1, <n> questions.
+
+- **<YYYY-MM-DD HH:MM> — ANSWERS RECEIVED** — research, round 1.
+
+- **<YYYY-MM-DD HH:MM> — PHASE COMPLETED** — research. Output:
+  `02-research/research-report.md`.
+
 - **<YYYY-MM-DD HH:MM> — GATE PRESENTED** — business. BRD presented to human.
 
 - **<YYYY-MM-DD HH:MM> — GATE APPROVED** — business.

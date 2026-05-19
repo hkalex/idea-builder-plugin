@@ -1,6 +1,6 @@
 # Build Log
 
-> Part of Phase 4 (IO Agent). Chronological record of the build — task
+> Part of Phase 5 (IO Agent). Chronological record of the build — task
 > execution, subagent runs, test runs, integration. Append-only.
 
 ---

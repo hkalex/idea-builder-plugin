@@ -38,7 +38,7 @@ Read `<idea>/run-state.json`.
   and stop.
 - If `phases.assurance.status` is already `complete`, assurance has already
   run. Tell the human, point them to
-  `<idea>/05-assurance/assurance-report.md`, and ask whether they want to
+  `<idea>/06-assurance/assurance-report.md`, and ask whether they want to
   re-run it before proceeding. Only continue if they confirm.
 
 ## Step 2 — Run the Assurance phase
@@ -47,13 +47,13 @@ Read `<idea>/run-state.json`.
    `current_status: "in_progress"`. Append "PHASE STARTED — assurance" to
    `<idea>/master-log.md`.
 2. Load `.claude/agents/aa-agent.md` and follow it exactly. The AA Agent will:
-   - Build `<idea>/05-assurance/alignment-checklist.md` — items for idea
+   - Build `<idea>/06-assurance/alignment-checklist.md` — items for idea
      alignment, business alignment, and technical alignment.
    - Evaluate each item against the delivered code and the implementation
      summary, marking each Aligned / Partially aligned / Not aligned / Unclear.
    - For Unclear items, batch questions to the human and log them to
-     `<idea>/05-assurance/qa-log.md`.
-   - Produce `<idea>/05-assurance/assurance-report.md`.
+     `<idea>/06-assurance/qa-log.md`.
+   - Produce `<idea>/06-assurance/assurance-report.md`.
 
 ## Step 3 — Handle the verdict
 
@@ -75,11 +75,11 @@ When the assurance phase is complete:
    `current_phase` / `current_status` into the idea's entry in
    `.idea-builder/ideas-index.json`.
 2. Append "PHASE COMPLETED — assurance" and then "RUN COMPLETE" to
-   `<idea>/master-log.md`, with a one-paragraph summary and links to all five
+   `<idea>/master-log.md`, with a one-paragraph summary and links to all six
    phase folders.
 3. Tell the human:
    - Where the Assurance Report is
-     (`<idea>/05-assurance/assurance-report.md`).
+     (`<idea>/06-assurance/assurance-report.md`).
    - A summary of the AA findings, especially any "Not aligned" or "Partially
      aligned" checklist items and recommendations.
    - That the run is complete.

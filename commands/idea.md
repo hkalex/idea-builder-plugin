@@ -51,7 +51,7 @@ Check `.idea-builder/ideas-index.json` in the user's project.
    `payment-retry`). Confirm the slug and a human-readable **title** with the
    human in Step 4 rather than assuming them.
 3. Create the idea folder `.idea-builder/ideas/NNNN-slug/` with subfolders
-   `01-interview/` through `05-assurance/`.
+   `01-interview/` through `06-assurance/`.
 4. Create that idea's `master-log.md` from
    `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/master-log.template.md`.
 5. Create that idea's `run-state.json` from
@@ -100,7 +100,9 @@ When the Interview phase completes:
    - The idea is registered as `NNNN-slug` and is now the active idea.
    - The Idea Brief is ready at
      `.idea-builder/ideas/NNNN-slug/01-interview/idea-brief.md`.
-   - The next phase (business analysis) is run with `/idea-ba`, which acts on
-     the active idea.
+   - The next phase (internet research) is run with `/idea-research`, which
+     searches for existing solutions, competitive landscape, and technical
+     approaches, and asks research-informed follow-up questions before business
+     analysis begins.
 
 Do not start the business phase. This command ends here.

@@ -34,7 +34,7 @@ Read `<idea>/run-state.json`.
   Tell the human the BA gate must be approved before solution work and stop.
 - If `phases.solution.status` is already `complete`, the Solution Document
   already exists. Tell the human, point them to
-  `<idea>/03-solution/solution.md`, and ask whether they want to re-run
+  `<idea>/04-solution/solution.md`, and ask whether they want to re-run
   the phase before proceeding. Only continue if they confirm.
 
 This command is also the re-entry point for a **loop-back to the solution
@@ -48,11 +48,11 @@ phase**. If the idea's `run-state.json` shows a pending loop-back targeting
    `<idea>/master-log.md`.
 2. Load `.claude/agents/sa-agent.md` and follow it exactly. The SA Agent will:
    - If `codebase_mode` is `existing`, scan the codebase at `codebase_paths`
-     and write `<idea>/03-solution/codebase-scan.md` (read-only — no code
+     and write `<idea>/04-solution/codebase-scan.md` (read-only — no code
      changes in this phase).
    - Batch its technical questions to the human, log all Q&A to
-     `<idea>/03-solution/qa-log.md`.
-   - Produce `<idea>/03-solution/solution.md`.
+     `<idea>/04-solution/qa-log.md`.
+   - Produce `<idea>/04-solution/solution.md`.
 3. If the SA Agent raises a blocker (e.g. a requirement is infeasible, or the
    codebase contradicts the BRD), follow the loop-back protocol in
    `orchestration-rules.md` — the target may be the business or interview
@@ -79,7 +79,7 @@ When the solution phase is complete and the gate approved:
    `.idea-builder/ideas-index.json`.
 2. Append "PHASE COMPLETED — solution" to `<idea>/master-log.md`.
 3. Tell the human the Solution Document is approved at
-   `<idea>/03-solution/solution.md`, and that implementation is run with
+   `<idea>/04-solution/solution.md`, and that implementation is run with
    `/idea-implement`.
 
 Do not start the implementation phase. This command ends here.

@@ -12,7 +12,7 @@
       "folder": "ideas/0001-payment-retry",
       "title": "Human-confirmed short title",
       "created_at": "ISO-8601",
-      "current_phase": "interview | business | solution | implementation | assurance",
+      "current_phase": "interview | research | business | solution | implementation | assurance",
       "current_status": "pending | in_progress | awaiting_gate | complete"
     },
     "sync_rule": "Each idea entry's current_phase/current_status mirror that idea's own run-state.json. The idea's run-state.json is the source of truth; this index is a convenience registry kept in step with it."

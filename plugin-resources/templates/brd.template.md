@@ -1,11 +1,11 @@
 # Business Requirements Document (BRD)
 
-> Output of Phase 2 (BA Agent). Business-focused. Specifies *what* and *why*,
+> Output of Phase 3 (BA Agent). Business-focused. Specifies *what* and *why*,
 > never *how*. No assumptions.
 
 - **Run title:** <title>
 - **Date:** <YYYY-MM-DD>
-- **Source:** `01-interview/idea-brief.md`
+- **Sources:** `01-interview/idea-brief.md`, `02-research/research-report.md`
 
 ## 1. Background & problem
 Restated from the Idea Brief.

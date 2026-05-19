@@ -36,7 +36,7 @@ Read `<idea>/run-state.json`.
   implementation and stop.
 - If `phases.implementation.status` is already `complete`, implementation has
   already run. Tell the human, point them to
-  `<idea>/04-implementation/implementation-summary.md`, and ask whether
+  `<idea>/05-implementation/implementation-summary.md`, and ask whether
   they want to re-run the phase before proceeding. Only continue if they
   confirm.
 
@@ -51,16 +51,16 @@ supplied to the IO Agent.
    `current_status: "in_progress"`. Append "PHASE STARTED — implementation" to
    `<idea>/master-log.md`.
 2. Load `.claude/agents/io-agent.md` and follow it exactly. The IO Agent will:
-   - Write `<idea>/04-implementation/implementation-plan.md` (work breakdown,
+   - Write `<idea>/05-implementation/implementation-plan.md` (work breakdown,
      milestones, test strategy).
-   - Write `<idea>/04-implementation/subagent-structure.md` documenting each
+   - Write `<idea>/05-implementation/subagent-structure.md` documenting each
      subagent's role, responsibilities, and verbatim input prompt.
    - Execute the build — spawn Developer / Tester / Reviewer / Infrastructure
      subagents, write real code, run tests — recording progress in
-     `<idea>/04-implementation/build-log.md`.
-   - Produce `<idea>/04-implementation/implementation-summary.md`.
+     `<idea>/05-implementation/build-log.md`.
+   - Produce `<idea>/05-implementation/implementation-summary.md`.
    - Batch any genuinely undecided implementation questions to the human and
-     log them to `<idea>/04-implementation/qa-log.md`.
+     log them to `<idea>/05-implementation/qa-log.md`.
 3. If the IO Agent raises a blocker (e.g. the Solution Document proves
    infeasible during the build), follow the loop-back protocol in
    `orchestration-rules.md` — the target would be the solution phase.
@@ -89,7 +89,7 @@ When the implementation phase is complete and the gate approved:
    `.idea-builder/ideas-index.json`.
 2. Append "PHASE COMPLETED — implementation" to `<idea>/master-log.md`.
 3. Tell the human what was built, where the summary is
-   (`<idea>/04-implementation/implementation-summary.md`), and that
+   (`<idea>/05-implementation/implementation-summary.md`), and that
    assurance is run with `/idea-assurance`.
 
 Do not start the assurance phase. This command ends here.

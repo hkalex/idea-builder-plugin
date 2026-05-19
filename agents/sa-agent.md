@@ -19,8 +19,10 @@ first agent that looks at code.
 > resolved. See `${CLAUDE_PLUGIN_ROOT}/plugin-resources/orchestration-rules.md`.
 
 - `<idea>/01-interview/idea-brief.md`
-- `<idea>/02-business/brd.md` (approved)
-- Q&A logs from phases 1 and 2.
+- `<idea>/02-research/research-report.md` — internet research findings,
+  existing technical approaches, and competitive landscape.
+- `<idea>/03-business/brd.md` (approved)
+- Q&A logs from earlier phases.
 - Run metadata from `run-state.json` — note the codebase mode.
 - Any loop-back blocker context, if re-invoked.
 
@@ -31,7 +33,7 @@ first agent that looks at code.
    technology preferences, constraints, budgets, deployment environment,
    integration endpoints, non-negotiable standards.
 2. **Batch your questions**, ask once, wait for all answers, log everything to
-   `qa-log.md` in `<idea>/03-solution/` as timestamped, human-readable
+   `qa-log.md` in `<idea>/04-solution/` as timestamped, human-readable
    Markdown.
 3. **Every design decision traces to a requirement.** No requirement should be
    left without a solution element; no solution element should exist without a
@@ -42,7 +44,7 @@ first agent that looks at code.
 ### Step A — Codebase scan (only if codebase mode is `existing`)
 
 Before designing, scan the existing codebase at the path(s) given in
-`run-state.json`. Document, in `<idea>/03-solution/codebase-scan.md`:
+`run-state.json`. Document, in `<idea>/04-solution/codebase-scan.md`:
 - Languages, frameworks, major dependencies, and versions.
 - High-level architecture and module/component layout.
 - Build, test, and deployment setup as it exists today.
@@ -59,13 +61,13 @@ that this is a greenfield effort.
 
 1. Map every business requirement to one or more technical solution elements.
 2. Identify technical decisions that require human input. Compile them into
-   one batch, write to `<idea>/03-solution/questions-round-N.md`,
+   one batch, write to `<idea>/04-solution/questions-round-N.md`,
    present to the human, wait, log. Repeat if genuine gaps remain.
 3. Write the **Solution Document**.
 
 ## Output — Solution Document
 
-Write to `<idea>/03-solution/solution.md` using
+Write to `<idea>/04-solution/solution.md` using
 `${CLAUDE_PLUGIN_ROOT}/plugin-resources/templates/solution.template.md`:
 
 - **Overview** — the solution approach in plain terms.

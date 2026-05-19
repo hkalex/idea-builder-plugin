@@ -1,11 +1,11 @@
 # Solution Document
 
-> Output of Phase 3 (SA Agent). The technical specification, design, and
+> Output of Phase 4 (SA Agent). The technical specification, design, and
 > architecture. Every element traces to a business requirement. No assumptions.
 
 - **Run title:** <title>
 - **Date:** <YYYY-MM-DD>
-- **Sources:** `01-interview/idea-brief.md`, `02-business/brd.md`
+- **Sources:** `01-interview/idea-brief.md`, `02-research/research-report.md`, `03-business/brd.md`
 - **Codebase mode:** <new | existing>
 
 ## 1. Overview
