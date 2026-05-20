@@ -57,9 +57,35 @@ Do not change any code in this step — it is read-only discovery.
 If codebase mode is `new`, skip this step and note in the Solution Document
 that this is a greenfield effort.
 
-### Step B — Design
+### Step B — Internet research for templates and boilerplates
+
+Before designing from scratch, search the internet for established starting
+points relevant to the technology stack and problem domain identified in the
+BRD and codebase scan (or likely stack for greenfield projects).
+
+Search for:
+- Official starter templates, scaffold generators, or CLI boilerplates (e.g.,
+  `create-*` tools, framework starters, cloud provider templates).
+- Widely-adopted open-source boilerplates on GitHub with active maintenance.
+- Industry-standard project structures or reference architectures from
+  authoritative sources (framework docs, cloud vendors, standards bodies).
+- Any canonical patterns cited in the research report.
+
+**Using templates/boilerplates is strongly recommended** — prefer an
+established, maintained starting point over a bespoke design whenever one
+exists that covers a meaningful portion of the requirements. Document your
+findings (name, URL, key features, fit assessment) in
+`<idea>/04-solution/template-research.md`. For each candidate, state explicitly
+whether you recommend using it and why.
+
+If no suitable template exists, document that conclusion with the queries
+you ran and why the candidates were rejected.
+
+### Step C — Design
 
 1. Map every business requirement to one or more technical solution elements.
+   Where a template or boilerplate was selected in Step B, anchor the design to
+   it — describe what it provides and what must be added on top.
 2. Identify technical decisions that require human input. Compile them into
    one batch, write to `<idea>/04-solution/questions-round-N.md`,
    present to the human, wait, log. Repeat if genuine gaps remain.
@@ -76,6 +102,8 @@ Write to `<idea>/04-solution/solution.md` using
   Include a diagram (ASCII or Mermaid).
 - **Technical specification** — for each business requirement (BR-n), the
   technical design that satisfies it, labelled TR-n with explicit traceability.
+- **Template / boilerplate** — the selected starting point (name, URL, version),
+  why it was chosen, and what it covers. If none was used, state why.
 - **Technology choices** — languages, frameworks, services, with the reason
   for each and which human decision or constraint it follows from.
 - **Data design** — schemas, models, storage, migrations if relevant.
